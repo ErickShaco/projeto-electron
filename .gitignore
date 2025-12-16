@@ -1,4 +1,9 @@
 
+# Arquivos grandes/compactados
+*.zip
+*.rar
+*.tar.gz
+dist.zip
 node_modules/
 
 # Logs
