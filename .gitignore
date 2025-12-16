@@ -1,0 +1,29 @@
+
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Arquivos de build do Electron
+dist/
+build/
+out/
+
+# Arquivos temporários
+.tmp/
+.cache/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos do IDE
+.vscode/
+.idea/
+
+# Arquivos de ambiente
+.env
+.env.local
+.env.production
